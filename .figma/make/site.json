@@ -1,0 +1,10 @@
+{
+  "description": "Streamline pharmaceutical inventory management with real-time tracking, order processing, and reporting tools designed for pharmacies and healthcare providers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
